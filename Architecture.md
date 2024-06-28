@@ -1,7 +1,3 @@
-# Welcome to the ECM project!
-
-ECM is an championship manager aimed to provide a safe and reliable way to control and register Engineering Contest, i.e: Spaghetti Bridge Contest, AeroDesign, Baja, Formula SAE and so on. 
-
 # System architecture overview
 
 The diagram below conceptualizes a Round based competition: 
